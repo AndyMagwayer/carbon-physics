@@ -1,6 +1,12 @@
 # carbon-physics
 An atom is the smallest particle of an element that can exist on its own. In other words, if you have a bar of solid gold, the smallest particle that could exist by itself and still be considered gold would be one atom of gold.
 
+## Read the diagram
+
+[`index.html`](index.html) labels the scene **Carbon-12** and gives the nucleus separate `proton` and `neutron` elements. [`main.css`](main.css) animates the visual nucleus and orbit cloud. This is a stylized model: do not read the animated paths as literal trajectories or the visible elements as a complete particle count.
+
+To experiment, open the entry page, then compare the nucleus markup with `orbit-cloud` in the stylesheet before changing the animation.
+
 ## Deploy: 
 
 https://atom-inside-carbon-physics-magamed.netlify.app/
