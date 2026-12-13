@@ -1,4 +1,11 @@
 # carbon-physics
+
+## Editing the motion without rebuilding the figure
+
+[index.html](index.html) provides the Carbon-12 labels and particle markup. The depth and motion are defined in [main.css](main.css): the orbit cloud uses alternating motion, while the nucleus uses separate rotational timelines. To soften the animation, test the cloud and nucleus durations independently rather than scaling the whole figure.
+
+The motion is decorative. These are CSS timing values, not atomic periods or measurements.
+
 An atom is the smallest particle of an element that can exist on its own. In other words, if you have a bar of solid gold, the smallest particle that could exist by itself and still be considered gold would be one atom of gold.
 
 ## Deploy: 
