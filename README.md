@@ -1,3 +1,9 @@
+## Test the diagram without motion
+
+The Carbon‑12 labels live in the HTML, separately from `orbit-cloud` in the stylesheet. Pause animations in the browser developer tools and check whether the inner shell, outer shell and nucleus labels are still readable. This isolates a labeling issue from a timing issue.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css).
+
 # carbon-physics
 An atom is the smallest particle of an element that can exist on its own. In other words, if you have a bar of solid gold, the smallest particle that could exist by itself and still be considered gold would be one atom of gold.
 
