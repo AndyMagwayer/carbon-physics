@@ -118,3 +118,7 @@ Protons and neutrons are present in the atom's nucleus, whereas electrons revolv
 
 
 ![Image alt](https://github.com/AndyMagwayer/carbon-physics/blob/main/What-is-an-Atom.jpg)
+
+## Check the portrait overrides
+
+[main.css](main.css) changes several rotations inside a portrait-orientation media query. When adjusting a label or diagram element’s angle, compare both orientations instead of assuming the base declaration controls the portrait view.
