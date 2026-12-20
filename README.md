@@ -118,3 +118,7 @@ Protons and neutrons are present in the atom's nucleus, whereas electrons revolv
 
 
 ![Image alt](https://github.com/AndyMagwayer/carbon-physics/blob/main/What-is-an-Atom.jpg)
+
+## Keep zoom separate from diagram size
+
+In [main.css](main.css), the scene sizes its diagram with `vmin` and separately applies a 1.5× 3D scale for zoom styling. When changing the baseline size, compare both unzoomed and zoomed states to check that the expanded diagram still fits the available space.
