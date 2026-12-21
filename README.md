@@ -118,3 +118,7 @@ Protons and neutrons are present in the atom's nucleus, whereas electrons revolv
 
 
 ![Image alt](https://github.com/AndyMagwayer/carbon-physics/blob/main/What-is-an-Atom.jpg)
+
+## Keep the particle and orbit timing in sync
+
+The electron orbit and its particle animation both take their duration from `--tim` in [main.css](main.css). The orbit starts half a cycle in, while the particle has no delay. To retime this pair, change `--tim` rather than changing one duration in isolation.
