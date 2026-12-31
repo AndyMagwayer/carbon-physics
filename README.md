@@ -118,3 +118,7 @@ Protons and neutrons are present in the atom's nucleus, whereas electrons revolv
 
 
 ![Image alt](https://github.com/AndyMagwayer/carbon-physics/blob/main/What-is-an-Atom.jpg)
+
+## Make the explanatory labels available without hover
+
+In [index.html](index.html) the information labels are real HTML content, but the `i` control is a plain `div`. [main.css](main.css) sets the labels to 5% opacity by default and reveals them through `.show-info:hover` or individual label hover. A touch or keyboard learner may not discover this information. A future accessible version should use a labeled button or an always-visible text summary; verify that the explanations remain readable without hovering the diagram.
