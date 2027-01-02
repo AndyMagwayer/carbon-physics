@@ -118,3 +118,8 @@ Protons and neutrons are present in the atom's nucleus, whereas electrons revolv
 
 
 ![Image alt](https://github.com/AndyMagwayer/carbon-physics/blob/main/What-is-an-Atom.jpg)
+
+
+## Check the readable size of the scientific labels
+
+The captions in [main.css](main.css) use `1.5vmin` for paragraph text and `1vmin` for the charge annotations. On a viewport whose shorter dimension is 320 pixels, those values would resolve to 4.8 and 3.2 CSS pixels before any orientation overrides; portrait rules increase them to 6.4 and 5.28 pixels at that width. For a learner-facing derivative, give explanatory text a readable rem-based minimum and allow the caption boxes to grow around it. Enlarging the animated atom alone does not enlarge these sibling labels.
